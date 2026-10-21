@@ -1,0 +1,2264 @@
+[
+  {
+    "instance_id": "giul39_p01_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p01_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p02_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p03_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p04_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p05_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "giul39_p06_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p01_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p02_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p03_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p04_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p05_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p06_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p07_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p08_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p09_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p10_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p11_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_high_tight",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_high_tight",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_high_tight",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_low_loose",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_low_loose",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_low_loose",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_medium_moderate",
+    "timing_repetition": 1,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_medium_moderate",
+    "timing_repetition": 2,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  },
+  {
+    "instance_id": "janos-us-ca_p12_medium_moderate",
+    "timing_repetition": 3,
+    "completed_algorithms": [
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q",
+      "yeh_2015"
+    ],
+    "all_completed_solution_counts_match": true,
+    "all_completed_boundary_sets_match": true,
+    "rala_c_q_deterministic_match": true
+  }
+]

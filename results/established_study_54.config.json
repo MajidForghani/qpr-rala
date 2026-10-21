@@ -1,0 +1,25 @@
+{
+  "experiment": {
+    "design": "frozen_sndlib_established_54",
+    "manifest": "sndlib_established_54.jsonl",
+    "manifest_sha256": "a4410de56f9211c689837fe6ff099039e03d46b80304dc25f11f6272440b03a1",
+    "algorithms": [
+      "yeh_2015",
+      "ncm_2023",
+      "rala_b",
+      "rala_c",
+      "rala_q"
+    ],
+    "timing_repetitions": 3,
+    "timeout_seconds": 120.0,
+    "instance_indices": null,
+    "execution_order": "deterministic cyclic rotation by instance and repetition",
+    "timeout_repetition_policy": "one censored timeout; later repetitions skipped",
+    "topology_use": "undirected"
+  },
+  "python": "3.14.6",
+  "numpy": "2.4.6",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "logical_cpu_count": 12
+}

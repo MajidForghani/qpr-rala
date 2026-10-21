@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite this repository and the associated paper."
+title: "QPR-RALA: Exact resource-aware look-ahead algorithms for quickest path reliability"
+type: software
+version: 1.0.0
+date-released: 2026-10-21
+authors:
+  - family-names: "Forghani-elahabad"
+    given-names: "Majid"
+    affiliation: "Federal University of ABC"
+repository-code: "https://github.com/MajidForghani/qpr-rala"
+url: "https://github.com/MajidForghani/qpr-rala"
+license: MIT
+keywords:
+  - quickest path reliability
+  - multistate flow network
+  - lower boundary vector
+  - network reliability
+  - exact enumeration
+  - resource-aware look-ahead
+abstract: >-
+  Exact sequential implementations, frozen instances, raw results, and
+  reproducibility scripts for RALA-B, RALA-C, and RALA-Q, together with the
+  NCM-2023 and Yeh-2015 comparison algorithms.

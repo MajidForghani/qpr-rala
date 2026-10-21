@@ -1,0 +1,10 @@
+{
+  "instances": 1080,
+  "common_completions": 1017,
+  "all_common_boundary_sets_match": true,
+  "all_common_rala_c_q_search_counters_match": true,
+  "rala_q_faster_than_rala_c_count": 614,
+  "rala_q_faster_than_rala_b_count": 137,
+  "capacity_aware_pruning_active_instances": 788,
+  "interpretation_note": "Use the prespecified factor table and completion/timeout results; do not select an algorithm from this JSON alone. RALA-H remains excluded unless stable, practically meaningful switching regimes emerge."
+}

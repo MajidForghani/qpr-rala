@@ -1,0 +1,184 @@
+{
+  "bootstrap": {
+    "seed": 20261021,
+    "replications": 20000,
+    "paired_instances": 1017,
+    "aggregate_c_over_q": 1.0535111372961743,
+    "aggregate_c_over_q_percentile_95_ci": [
+      1.04359899967424,
+      1.0534585880087226,
+      1.06330663932453
+    ],
+    "median_paired_c_over_q": 1.0132356243428169,
+    "median_paired_c_over_q_percentile_95_ci": [
+      1.0090193437617692,
+      1.0132356243428169,
+      1.0175930329305674
+    ],
+    "q_faster_count": 614
+  },
+  "par2": {
+    "ncm_2023": {
+      "sum": 93937.5284833996,
+      "mean": 86.97919304018481
+    },
+    "rala_b": {
+      "sum": 28908.294968300197,
+      "mean": 26.766939785463144
+    },
+    "rala_c": {
+      "sum": 30216.146500200302,
+      "mean": 27.977913426111392
+    },
+    "rala_q": {
+      "sum": 29722.64983669955,
+      "mean": 27.520972071018104
+    }
+  },
+  "component_times": [
+    {
+      "capacity_levels": 4,
+      "algorithm": "rala_b",
+      "instances": 253,
+      "median_preprocessing_time": 0.002130300003045704,
+      "median_enumeration_time": 0.01636099999814178,
+      "median_total_time": 0.018941499998618383
+    },
+    {
+      "capacity_levels": 4,
+      "algorithm": "rala_c",
+      "instances": 253,
+      "median_preprocessing_time": 0.003772900003241375,
+      "median_enumeration_time": 0.016110400003526593,
+      "median_total_time": 0.019117000003461726
+    },
+    {
+      "capacity_levels": 4,
+      "algorithm": "rala_q",
+      "instances": 253,
+      "median_preprocessing_time": 0.003843600003165193,
+      "median_enumeration_time": 0.015761399998154957,
+      "median_total_time": 0.018962200003443286
+    },
+    {
+      "capacity_levels": 8,
+      "algorithm": "rala_b",
+      "instances": 257,
+      "median_preprocessing_time": 0.0021452000073622912,
+      "median_enumeration_time": 0.017519199987873435,
+      "median_total_time": 0.020265800005290657
+    },
+    {
+      "capacity_levels": 8,
+      "algorithm": "rala_c",
+      "instances": 257,
+      "median_preprocessing_time": 0.004944799991790205,
+      "median_enumeration_time": 0.015645899999071844,
+      "median_total_time": 0.020671099991886877
+    },
+    {
+      "capacity_levels": 8,
+      "algorithm": "rala_q",
+      "instances": 257,
+      "median_preprocessing_time": 0.005200899991905317,
+      "median_enumeration_time": 0.014544699995894916,
+      "median_total_time": 0.019982600017101504
+    },
+    {
+      "capacity_levels": 16,
+      "algorithm": "rala_b",
+      "instances": 252,
+      "median_preprocessing_time": 0.0021342999971238896,
+      "median_enumeration_time": 0.0176538499945309,
+      "median_total_time": 0.020086849996005185
+    },
+    {
+      "capacity_levels": 16,
+      "algorithm": "rala_c",
+      "instances": 252,
+      "median_preprocessing_time": 0.007359449999057688,
+      "median_enumeration_time": 0.016579699993599206,
+      "median_total_time": 0.024976950000564102
+    },
+    {
+      "capacity_levels": 16,
+      "algorithm": "rala_q",
+      "instances": 252,
+      "median_preprocessing_time": 0.007774099998641759,
+      "median_enumeration_time": 0.016220949997659773,
+      "median_total_time": 0.025278749992139637
+    },
+    {
+      "capacity_levels": 32,
+      "algorithm": "rala_b",
+      "instances": 255,
+      "median_preprocessing_time": 0.002148500003386289,
+      "median_enumeration_time": 0.021195600013015792,
+      "median_total_time": 0.024104799987981096
+    },
+    {
+      "capacity_levels": 32,
+      "algorithm": "rala_c",
+      "instances": 255,
+      "median_preprocessing_time": 0.012758500000927597,
+      "median_enumeration_time": 0.02284920000238344,
+      "median_total_time": 0.0361677999899257
+    },
+    {
+      "capacity_levels": 32,
+      "algorithm": "rala_q",
+      "instances": 255,
+      "median_preprocessing_time": 0.01349599999957718,
+      "median_enumeration_time": 0.0209871000261046,
+      "median_total_time": 0.03602090000640601
+    }
+  ],
+  "scan_depth": [
+    {
+      "capacity_levels": 4,
+      "instances": 253,
+      "levels_examined": 137315839,
+      "queries": 96956526,
+      "levels_per_query": 1.4162619543526136,
+      "aggregate_c_over_q": 1.0384808933186411
+    },
+    {
+      "capacity_levels": 8,
+      "instances": 257,
+      "levels_examined": 76303721,
+      "queries": 48716301,
+      "levels_per_query": 1.5662872474656893,
+      "aggregate_c_over_q": 1.0424549358062585
+    },
+    {
+      "capacity_levels": 16,
+      "instances": 252,
+      "levels_examined": 174497672,
+      "queries": 68529606,
+      "levels_per_query": 2.5463107434179615,
+      "aggregate_c_over_q": 1.0694936507799147
+    },
+    {
+      "capacity_levels": 32,
+      "instances": 255,
+      "levels_examined": 148361531,
+      "queries": 62790530,
+      "levels_per_query": 2.3628010625169114,
+      "aggregate_c_over_q": 1.0632680001292087
+    }
+  ],
+  "fastest_credit": {
+    "ncm_2023": 22.0,
+    "rala_b": 895.0,
+    "rala_c": 10.0,
+    "rala_q": 137.0
+  },
+  "fastest_percentage_of_all_1080": {
+    "ncm_2023": 2.037037037037037,
+    "rala_b": 82.87037037037037,
+    "rala_c": 0.9259259259259259,
+    "rala_q": 12.685185185185185
+  },
+  "tie_instances": 0,
+  "unsolved_by_all": 16
+}
