@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.spyproject/
+.spyderproject
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+~$*
