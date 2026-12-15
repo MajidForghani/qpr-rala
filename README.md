@@ -121,6 +121,8 @@ experiments are synthetic and reproducibly assigned. They must not be
 interpreted as operational measurements. See `THIRD_PARTY_DATA.md` for source
 and attribution information.
 
+The [COR revision supplement](cor-revision/) contains the coupled-bound experiment, its frozen inputs and raw results, and the scripts used to audit pruning counts and scan depth.
+
 ## Citation
 
 The repository includes `CITATION.cff`. GitHub will display a
