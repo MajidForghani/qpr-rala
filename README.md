@@ -1,8 +1,7 @@
 # QPR-RALA
 
 This repository contains the complete reproducibility package for the paper
-**“An Efficient Resource-Aware Look-Ahead Algorithm for the Quickest Path
-Reliability Problem in Multistate Flow Networks.”**
+**“Efficient Lower Boundary Vector Enumeration for the Quickest Path Reliability Problem.”**
 
 The repository implements and compares five exact algorithms for generating
 the lower boundary vectors of the quickest path reliability problem under time
